@@ -11,11 +11,11 @@
 <table>
 <tr>
 <td width="50%">
-<a href="https://github.com/mohamadar8162-design/fastgrab"><img src="https://raw.githubusercontent.com/mohamadar8162-design/fastgrab/main/assets/screenshot.png" alt="FastGrab desktop app"></a>
+<a href="https://github.com/mohamad-mhajna/fastgrab"><img src="https://raw.githubusercontent.com/mohamad-mhajna/fastgrab/main/assets/screenshot.png" alt="FastGrab desktop app"></a>
 </td>
 <td width="50%">
 
-**[⚡ FastGrab](https://github.com/mohamadar8162-design/fastgrab)**: a download manager that's **up to 15× faster** than a browser download.
+**[⚡ FastGrab](https://github.com/mohamad-mhajna/fastgrab)**: a download manager that's **up to 15× faster** than a browser download.
 
 - Splits each file across many connections, with work stealing and crash-safe resume
 - Desktop app, browser extension, system tray, scheduler, auto-update
@@ -23,7 +23,7 @@
 - English, Arabic and Hebrew
 - Pure Python, zero dependencies, tested on Windows, macOS and Linux
 
-[**Download for Windows →**](https://github.com/mohamadar8162-design/fastgrab/releases/latest)
+[**Download for Windows →**](https://github.com/mohamad-mhajna/fastgrab/releases/latest)
 
 </td>
 </tr>
