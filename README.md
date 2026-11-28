@@ -15,7 +15,7 @@
 </td>
 <td width="50%">
 
-**[⚡ FastGrab](https://github.com/mohamad-mhajna/fastgrab)**: a download manager that's **up to 15× faster** than a browser download.
+<img src="https://raw.githubusercontent.com/mohamad-mhajna/fastgrab/main/assets/icon-256.png" width="20" alt=""> **[FastGrab](https://github.com/mohamad-mhajna/fastgrab)**: a download manager that's **up to 15× faster** than a browser download.
 
 - Splits each file across many connections, with work stealing and crash-safe resume
 - Desktop app, browser extension, system tray, scheduler, auto-update
