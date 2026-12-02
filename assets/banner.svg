@@ -3,10 +3,11 @@
 <defs><clipPath id="card"><rect width="1200" height="300" rx="20"/></clipPath></defs>
 <g clip-path="url(#card)">
 <rect width="1200" height="300" fill="#19191b"/>
-<text x="64" y="104" font-size="22" fill="#a1a1a6">Hi, I'm</text>
-<text x="64" y="166" font-size="58" font-weight="800" fill="#ededed">Mohamad Mahajna</text>
-<text x="64" y="208" font-size="21" fill="#ededed">Software Engineering student @ Kinneret Academic College</text>
-<text x="64" y="240" font-size="17" fill="#a1a1a6">I build fast, practical tools · Arabic · Hebrew · English</text>
+<g transform="translate(64 90) scale(.882) translate(-40 -60)"><path fill="#ededed" d="M40 60 40 196 62 196 62 60ZM194 60 194 196 216 196 216 60Z"/><path fill="#4c8dff" d="M184 63.43 184 60 159.05 60 128 130.12 96.95 60 72 60 72 63.43 128 189.88Z"/></g>
+<text x="259" y="104" font-size="22" fill="#a1a1a6">Hi, I'm</text>
+<text x="259" y="166" font-size="58" font-weight="800" fill="#ededed">Mohamad Mahajna</text>
+<text x="259" y="208" font-size="21" fill="#ededed">Software Engineering student @ Kinneret Academic College</text>
+<text x="259" y="240" font-size="17" fill="#a1a1a6">I build fast, practical tools · Arabic · Hebrew · English</text>
 <rect x="1000" y="84" width="3" height="152" rx="1.5" fill="#4c8dff"/>
 <g font-size="40" font-weight="500">
 <text x="1136" y="118" fill="#ededed" text-anchor="end">Hello</text>
