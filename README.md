@@ -6,21 +6,37 @@
 - 🛠️ I like building tools people actually use: fast, simple and well tested
 - 🌍 I speak **Arabic**, **Hebrew** and **English**
 
-### Featured project
+### Projects
 
 <table>
+<tr>
+<td width="50%">
+<a href="https://mohamad-mhajna.github.io/qalam/"><img src="https://raw.githubusercontent.com/mohamad-mhajna/qalam/main/docs/screenshots/desktop-en.png" alt="Qalam: typed text on the left, a handwritten page on the right"></a>
+</td>
+<td width="50%">
+
+**[Qalam](https://github.com/mohamad-mhajna/qalam)**: turns typed text into realistic handwriting, right in the browser.
+
+- Hebrew and English, even mixed on one line, with full bidirectional text support
+- Use your own handwriting: print a template, take a photo, and it becomes a font
+- Open Word and PDF files, export to PDF or PNG
+- React + TypeScript, no server: nothing is uploaded
+
+[**Try it live →**](https://mohamad-mhajna.github.io/qalam/)
+
+</td>
+</tr>
 <tr>
 <td width="50%">
 <a href="https://github.com/mohamad-mhajna/fastgrab"><img src="https://raw.githubusercontent.com/mohamad-mhajna/fastgrab/main/assets/screenshot.png" alt="FastGrab desktop app"></a>
 </td>
 <td width="50%">
 
-<img src="https://raw.githubusercontent.com/mohamad-mhajna/fastgrab/main/assets/icon-256.png" width="20" alt=""> **[FastGrab](https://github.com/mohamad-mhajna/fastgrab)**: a download manager that's **up to 15× faster** than a browser download.
+**[FastGrab](https://github.com/mohamad-mhajna/fastgrab)**: a download manager that's **up to 15× faster** than a browser download.
 
 - Splits each file across many connections, with work stealing and crash-safe resume
 - Desktop app, browser extension, system tray, scheduler, auto-update
 - Videos from YouTube, TikTok, Instagram and more
-- English, Arabic and Hebrew
 - Pure Python, zero dependencies, tested on Windows, macOS and Linux
 
 [**Download for Windows →**](https://github.com/mohamad-mhajna/fastgrab/releases/latest)
